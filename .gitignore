@@ -1,0 +1,10 @@
+# ignore all but specific files
+*
+
+# except these files
+!.gitignore
+!.github/
+!.github/**
+!*.json
+!.Disaster_Projects_Rate.py
+!.Disaster_Projects_TimeSeries.py

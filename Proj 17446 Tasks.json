@@ -1,0 +1,214 @@
+{
+  "taskStats": [
+    {
+      "date": "2024-10-17",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-18",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-19",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-20",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-21",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-22",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-23",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-25",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-27",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-28",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-10-29",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-01",
+      "mapped": 6,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-02",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-03",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-04",
+      "mapped": 4,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-05",
+      "mapped": 5,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-06",
+      "mapped": 4,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-07",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-14",
+      "mapped": 0,
+      "validated": 3,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-11-19",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-18",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-19",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-20",
+      "mapped": 4,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-21",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-22",
+      "mapped": 8,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-23",
+      "mapped": 8,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-24",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2024-12-25",
+      "mapped": 25,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-01-15",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-05-03",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-05-12",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-06-08",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-06-11",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-07-17",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-08-04",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    }
+  ]
+}

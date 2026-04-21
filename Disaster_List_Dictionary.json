@@ -1,0 +1,55 @@
+print_json_structure(dis_list,4)
+        mapResults: {
+          type: str
+          features: [
+            type: str
+            geometry: {
+              type: str
+              coordinates: [
+                float
+              ]
+            }
+            properties: {
+              projectId: int
+              priority: str
+            }
+          ]
+        }
+        results: [
+          projectId: int
+          locale: str
+          name: str
+          shortDescription: str
+          difficulty: str
+          priority: str
+          organisationName: str
+          organisationLogo: str
+          campaigns: [
+            id: int
+            name: str
+          ]
+          percentMapped: int
+          percentValidated: int
+          status: str
+          activeMappers: int
+          lastUpdated: str
+          dueDate: str
+          totalContributors: int
+          country: [
+            str
+          ]
+          creationDate: NoneType
+          author: str
+          partnerNames: NoneType
+          totalAreaSquareKilometers: NoneType
+        ]
+        pagination: {
+          hasNext: bool
+          hasPrev: bool
+          nextNum: int
+          page: int
+          pages: int
+          prevNum: NoneType
+          perPage: int
+          total: int
+        }

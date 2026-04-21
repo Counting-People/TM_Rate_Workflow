@@ -1,0 +1,46 @@
+{
+  "taskStats": [
+    {
+      "date": "2025-01-15",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-05-03",
+      "mapped": 2,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-05-12",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-06-08",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-06-11",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-07-17",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-08-04",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    }
+  ]
+}

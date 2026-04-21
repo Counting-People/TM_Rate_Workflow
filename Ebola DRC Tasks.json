@@ -1,0 +1,298 @@
+{
+  "taskStats": [
+    {
+      "date": "2025-09-10",
+      "mapped": 224,
+      "validated": 52,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-11",
+      "mapped": 203,
+      "validated": 258,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-12",
+      "mapped": 513,
+      "validated": 177,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-13",
+      "mapped": 283,
+      "validated": 134,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-14",
+      "mapped": 203,
+      "validated": 526,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-15",
+      "mapped": 325,
+      "validated": 337,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-16",
+      "mapped": 423,
+      "validated": 489,
+      "badImagery": 1
+    },
+    {
+      "date": "2025-09-17",
+      "mapped": 312,
+      "validated": 338,
+      "badImagery": 1
+    },
+    {
+      "date": "2025-09-18",
+      "mapped": 423,
+      "validated": 464,
+      "badImagery": 1
+    },
+    {
+      "date": "2025-09-19",
+      "mapped": 415,
+      "validated": 376,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-20",
+      "mapped": 344,
+      "validated": 284,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-21",
+      "mapped": 410,
+      "validated": 543,
+      "badImagery": 1
+    },
+    {
+      "date": "2025-09-22",
+      "mapped": 514,
+      "validated": 398,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-23",
+      "mapped": 710,
+      "validated": 780,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-24",
+      "mapped": 2,
+      "validated": 11,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-25",
+      "mapped": 416,
+      "validated": 365,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-26",
+      "mapped": 690,
+      "validated": 109,
+      "badImagery": 3
+    },
+    {
+      "date": "2025-09-27",
+      "mapped": 427,
+      "validated": 682,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-28",
+      "mapped": 389,
+      "validated": 544,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-09-29",
+      "mapped": 381,
+      "validated": 330,
+      "badImagery": 1
+    },
+    {
+      "date": "2025-09-30",
+      "mapped": 10,
+      "validated": 244,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-01",
+      "mapped": 403,
+      "validated": 153,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-02",
+      "mapped": 440,
+      "validated": 245,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-03",
+      "mapped": 453,
+      "validated": 320,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-04",
+      "mapped": 356,
+      "validated": 99,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-05",
+      "mapped": 0,
+      "validated": 76,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-06",
+      "mapped": 0,
+      "validated": 465,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-07",
+      "mapped": 0,
+      "validated": 179,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-08",
+      "mapped": 315,
+      "validated": 102,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-09",
+      "mapped": 56,
+      "validated": 267,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-10",
+      "mapped": 516,
+      "validated": 160,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-11",
+      "mapped": 0,
+      "validated": 354,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-13",
+      "mapped": 372,
+      "validated": 55,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-14",
+      "mapped": 0,
+      "validated": 157,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-15",
+      "mapped": 2,
+      "validated": 104,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-16",
+      "mapped": 0,
+      "validated": 55,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-29",
+      "mapped": 56,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-30",
+      "mapped": 75,
+      "validated": 47,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-10-31",
+      "mapped": 1,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-01",
+      "mapped": 3,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-02",
+      "mapped": 3,
+      "validated": 17,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-03",
+      "mapped": 33,
+      "validated": 8,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-04",
+      "mapped": 37,
+      "validated": 1,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-05",
+      "mapped": 28,
+      "validated": 162,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-06",
+      "mapped": 10,
+      "validated": 10,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-10",
+      "mapped": 6,
+      "validated": 0,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-11",
+      "mapped": 104,
+      "validated": 22,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-12",
+      "mapped": 35,
+      "validated": 6,
+      "badImagery": 0
+    },
+    {
+      "date": "2025-11-13",
+      "mapped": 53,
+      "validated": 15,
+      "badImagery": 0
+    }
+  ]
+}

@@ -1,0 +1,3298 @@
+{
+  "mapResults": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -75.779831,
+            20.040664
+          ]
+        },
+        "properties": {
+          "projectId": 34854,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.233109,
+            7.077195
+          ]
+        },
+        "properties": {
+          "projectId": 34394,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -77.836072,
+            17.981844
+          ]
+        },
+        "properties": {
+          "projectId": 34096,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -77.620747,
+            18.104556
+          ]
+        },
+        "properties": {
+          "projectId": 34062,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.134883,
+            -12.83144
+          ]
+        },
+        "properties": {
+          "projectId": 33864,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.335347,
+            34.779311
+          ]
+        },
+        "properties": {
+          "projectId": 32710,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.337113,
+            34.774663
+          ]
+        },
+        "properties": {
+          "projectId": 28320,
+          "priority": "URGENT"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -75.535217,
+            6.237525
+          ]
+        },
+        "properties": {
+          "projectId": 34788,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.261099,
+            7.188768
+          ]
+        },
+        "properties": {
+          "projectId": 34392,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.185016,
+            6.955982
+          ]
+        },
+        "properties": {
+          "projectId": 34326,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            83.026193,
+            27.482547
+          ]
+        },
+        "properties": {
+          "projectId": 34301,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            82.852389,
+            27.6936
+          ]
+        },
+        "properties": {
+          "projectId": 34300,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.102184,
+            26.798723
+          ]
+        },
+        "properties": {
+          "projectId": 34299,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            81.922975,
+            28.073041
+          ]
+        },
+        "properties": {
+          "projectId": 34298,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            81.861572,
+            27.927868
+          ]
+        },
+        "properties": {
+          "projectId": 34297,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.547755,
+            26.858734
+          ]
+        },
+        "properties": {
+          "projectId": 34296,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            82.935767,
+            27.543934
+          ]
+        },
+        "properties": {
+          "projectId": 34295,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            82.416648,
+            27.913211
+          ]
+        },
+        "properties": {
+          "projectId": 34294,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            81.719071,
+            28.215782
+          ]
+        },
+        "properties": {
+          "projectId": 34293,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.507174,
+            26.858713
+          ]
+        },
+        "properties": {
+          "projectId": 34264,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            83.072212,
+            27.563913
+          ]
+        },
+        "properties": {
+          "projectId": 34263,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.155857,
+            26.699533
+          ]
+        },
+        "properties": {
+          "projectId": 34262,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.536751,
+            26.941047
+          ]
+        },
+        "properties": {
+          "projectId": 34261,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.133681,
+            26.644597
+          ]
+        },
+        "properties": {
+          "projectId": 34260,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            82.997611,
+            27.68565
+          ]
+        },
+        "properties": {
+          "projectId": 34227,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.453686,
+            26.98172
+          ]
+        },
+        "properties": {
+          "projectId": 34194,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            83.157598,
+            27.684975
+          ]
+        },
+        "properties": {
+          "projectId": 34161,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.819365,
+            26.768461
+          ]
+        },
+        "properties": {
+          "projectId": 34128,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            44.625,
+            3.875
+          ]
+        },
+        "properties": {
+          "projectId": 33370,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            44.625,
+            3.875
+          ]
+        },
+        "properties": {
+          "projectId": 33369,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -8.667034,
+            8.198209
+          ]
+        },
+        "properties": {
+          "projectId": 29376,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.559597,
+            32.915054
+          ]
+        },
+        "properties": {
+          "projectId": 28419,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.6929,
+            32.808118
+          ]
+        },
+        "properties": {
+          "projectId": 27594,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.600437,
+            31.773452
+          ]
+        },
+        "properties": {
+          "projectId": 27331,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.752669,
+            32.489924
+          ]
+        },
+        "properties": {
+          "projectId": 27198,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.781829,
+            31.804232
+          ]
+        },
+        "properties": {
+          "projectId": 27165,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            9.56621,
+            7.322922
+          ]
+        },
+        "properties": {
+          "projectId": 24360,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -75.534198,
+            6.288134
+          ]
+        },
+        "properties": {
+          "projectId": 24129,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -75.628337,
+            6.270974
+          ]
+        },
+        "properties": {
+          "projectId": 21489,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -58.290642,
+            48.989254
+          ]
+        },
+        "properties": {
+          "projectId": 19873,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -1.008025,
+            39.33102
+          ]
+        },
+        "properties": {
+          "projectId": 17948,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            108.233201,
+            15.33719
+          ]
+        },
+        "properties": {
+          "projectId": 15466,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -36.650688,
+            -10.326026
+          ]
+        },
+        "properties": {
+          "projectId": 15418,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -36.984282,
+            -10.035362
+          ]
+        },
+        "properties": {
+          "projectId": 15417,
+          "priority": "HIGH"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.356001,
+            -8.80085
+          ]
+        },
+        "properties": {
+          "projectId": 33336,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -53.122238,
+            47.864372
+          ]
+        },
+        "properties": {
+          "projectId": 33204,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            125.267287,
+            -9.291216
+          ]
+        },
+        "properties": {
+          "projectId": 32643,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.117512,
+            -12.833478
+          ]
+        },
+        "properties": {
+          "projectId": 31686,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -100.436148,
+            20.603062
+          ]
+        },
+        "properties": {
+          "projectId": 31093,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            24.405163,
+            13.020658
+          ]
+        },
+        "properties": {
+          "projectId": 30003,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.119777,
+            -12.825805
+          ]
+        },
+        "properties": {
+          "projectId": 28848,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.176223,
+            -12.790619
+          ]
+        },
+        "properties": {
+          "projectId": 28155,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.175331,
+            -12.729892
+          ]
+        },
+        "properties": {
+          "projectId": 27627,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -62.709811,
+            17.246366
+          ]
+        },
+        "properties": {
+          "projectId": 26968,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.139491,
+            -12.736109
+          ]
+        },
+        "properties": {
+          "projectId": 26802,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            122.825357,
+            0.834927
+          ]
+        },
+        "properties": {
+          "projectId": 26507,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            122.054315,
+            0.51305
+          ]
+        },
+        "properties": {
+          "projectId": 26506,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.051201,
+            -12.713121
+          ]
+        },
+        "properties": {
+          "projectId": 26109,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.082207,
+            -12.681066
+          ]
+        },
+        "properties": {
+          "projectId": 25218,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -2.509469,
+            10.018249
+          ]
+        },
+        "properties": {
+          "projectId": 24855,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.104056,
+            -12.68605
+          ]
+        },
+        "properties": {
+          "projectId": 24822,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -2.662101,
+            10.961681
+          ]
+        },
+        "properties": {
+          "projectId": 24558,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -2.753404,
+            10.829627
+          ]
+        },
+        "properties": {
+          "projectId": 23898,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -1.993872,
+            10.86527
+          ]
+        },
+        "properties": {
+          "projectId": 23502,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.50296,
+            -29.35181
+          ]
+        },
+        "properties": {
+          "projectId": 23172,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            0.245995,
+            9.714931
+          ]
+        },
+        "properties": {
+          "projectId": 23106,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.98417,
+            9.403361
+          ]
+        },
+        "properties": {
+          "projectId": 22578,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.088171,
+            -0.717279
+          ]
+        },
+        "properties": {
+          "projectId": 22314,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            36.968243,
+            -0.421229
+          ]
+        },
+        "properties": {
+          "projectId": 22281,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            24.869615,
+            12.051509
+          ]
+        },
+        "properties": {
+          "projectId": 20433,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            45.105795,
+            -12.849779
+          ]
+        },
+        "properties": {
+          "projectId": 20334,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            125.387702,
+            -8.814313
+          ]
+        },
+        "properties": {
+          "projectId": 19081,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            65.749074,
+            31.637791
+          ]
+        },
+        "properties": {
+          "projectId": 18553,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.934259,
+            26.725696
+          ]
+        },
+        "properties": {
+          "projectId": 18550,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            84.38403,
+            27.652828
+          ]
+        },
+        "properties": {
+          "projectId": 18549,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.729909,
+            11.005197
+          ]
+        },
+        "properties": {
+          "projectId": 18504,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.187564,
+            19.670792
+          ]
+        },
+        "properties": {
+          "projectId": 18465,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.833136,
+            35.806929
+          ]
+        },
+        "properties": {
+          "projectId": 18443,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            25.294685,
+            13.493116
+          ]
+        },
+        "properties": {
+          "projectId": 18422,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.806035,
+            26.489488
+          ]
+        },
+        "properties": {
+          "projectId": 18409,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.315093,
+            26.777759
+          ]
+        },
+        "properties": {
+          "projectId": 18408,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.234707,
+            26.854724
+          ]
+        },
+        "properties": {
+          "projectId": 18407,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.815639,
+            26.550631
+          ]
+        },
+        "properties": {
+          "projectId": 18406,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.250063,
+            26.995572
+          ]
+        },
+        "properties": {
+          "projectId": 18405,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.322405,
+            26.83829
+          ]
+        },
+        "properties": {
+          "projectId": 18404,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.25909,
+            26.931966
+          ]
+        },
+        "properties": {
+          "projectId": 18403,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.731553,
+            26.462004
+          ]
+        },
+        "properties": {
+          "projectId": 18402,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.509711,
+            26.899917
+          ]
+        },
+        "properties": {
+          "projectId": 18401,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            32.513657,
+            15.555327
+          ]
+        },
+        "properties": {
+          "projectId": 18370,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.603876,
+            27.166651
+          ]
+        },
+        "properties": {
+          "projectId": 18358,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.692828,
+            27.533242
+          ]
+        },
+        "properties": {
+          "projectId": 18356,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.726652,
+            27.877471
+          ]
+        },
+        "properties": {
+          "projectId": 18355,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.603876,
+            27.166651
+          ]
+        },
+        "properties": {
+          "projectId": 18339,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.335465,
+            27.584485
+          ]
+        },
+        "properties": {
+          "projectId": 18338,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.303996,
+            27.484243
+          ]
+        },
+        "properties": {
+          "projectId": 18337,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            106.674405,
+            -7.108664
+          ]
+        },
+        "properties": {
+          "projectId": 18220,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -61.489096,
+            10.204928
+          ]
+        },
+        "properties": {
+          "projectId": 18197,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            34.348059,
+            4.205581
+          ]
+        },
+        "properties": {
+          "projectId": 18122,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            34.5636,
+            4.210862
+          ]
+        },
+        "properties": {
+          "projectId": 18119,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -61.034863,
+            10.147181
+          ]
+        },
+        "properties": {
+          "projectId": 18076,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -60.758449,
+            11.168531
+          ]
+        },
+        "properties": {
+          "projectId": 18075,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -61.620869,
+            10.248024
+          ]
+        },
+        "properties": {
+          "projectId": 18074,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -61.46795,
+            10.49076
+          ]
+        },
+        "properties": {
+          "projectId": 18073,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -61.131497,
+            10.591273
+          ]
+        },
+        "properties": {
+          "projectId": 18071,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            35.983633,
+            3.207173
+          ]
+        },
+        "properties": {
+          "projectId": 17976,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            35.763782,
+            3.496961
+          ]
+        },
+        "properties": {
+          "projectId": 17975,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.735388,
+            18.428822
+          ]
+        },
+        "properties": {
+          "projectId": 17823,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            31.325111,
+            -26.082481
+          ]
+        },
+        "properties": {
+          "projectId": 17821,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            104.780487,
+            21.67212
+          ]
+        },
+        "properties": {
+          "projectId": 17566,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.912121,
+            12.039452
+          ]
+        },
+        "properties": {
+          "projectId": 17523,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            80.70566,
+            16.356227
+          ]
+        },
+        "properties": {
+          "projectId": 17520,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -75.539125,
+            6.25097
+          ]
+        },
+        "properties": {
+          "projectId": 17519,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            91.322412,
+            22.848593
+          ]
+        },
+        "properties": {
+          "projectId": 17447,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            91.406145,
+            22.992589
+          ]
+        },
+        "properties": {
+          "projectId": 17446,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            91.445283,
+            23.103527
+          ]
+        },
+        "properties": {
+          "projectId": 17430,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            76.145588,
+            11.488644
+          ]
+        },
+        "properties": {
+          "projectId": 17285,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.854691,
+            38.90911
+          ]
+        },
+        "properties": {
+          "projectId": 17270,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.115923,
+            26.498417
+          ]
+        },
+        "properties": {
+          "projectId": 17124,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.009647,
+            26.566755
+          ]
+        },
+        "properties": {
+          "projectId": 17123,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.100169,
+            26.59145
+          ]
+        },
+        "properties": {
+          "projectId": 17121,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.136066,
+            26.754397
+          ]
+        },
+        "properties": {
+          "projectId": 17120,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.929807,
+            26.71034
+          ]
+        },
+        "properties": {
+          "projectId": 17119,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.878736,
+            26.512161
+          ]
+        },
+        "properties": {
+          "projectId": 17118,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            86.734078,
+            26.461686
+          ]
+        },
+        "properties": {
+          "projectId": 17117,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.34369,
+            -3.417551
+          ]
+        },
+        "properties": {
+          "projectId": 16853,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            2.125893,
+            6.672721
+          ]
+        },
+        "properties": {
+          "projectId": 16849,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.628086,
+            26.923913
+          ]
+        },
+        "properties": {
+          "projectId": 16844,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.335653,
+            3.351296
+          ]
+        },
+        "properties": {
+          "projectId": 16831,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.820641,
+            26.612089
+          ]
+        },
+        "properties": {
+          "projectId": 16795,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.875153,
+            26.639766
+          ]
+        },
+        "properties": {
+          "projectId": 16794,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.875153,
+            26.639766
+          ]
+        },
+        "properties": {
+          "projectId": 16793,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.865004,
+            26.510943
+          ]
+        },
+        "properties": {
+          "projectId": 16792,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            87.785653,
+            26.474219
+          ]
+        },
+        "properties": {
+          "projectId": 16791,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            94.296306,
+            19.0012
+          ]
+        },
+        "properties": {
+          "projectId": 16770,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            93.745462,
+            19.150469
+          ]
+        },
+        "properties": {
+          "projectId": 16769,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            81.297787,
+            28.442215
+          ]
+        },
+        "properties": {
+          "projectId": 16736,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            81.924895,
+            28.072943
+          ]
+        },
+        "properties": {
+          "projectId": 16733,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            93.99159,
+            19.761802
+          ]
+        },
+        "properties": {
+          "projectId": 16725,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -3.657339,
+            16.411005
+          ]
+        },
+        "properties": {
+          "projectId": 16721,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -5.542947,
+            14.188771
+          ]
+        },
+        "properties": {
+          "projectId": 16680,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -77.326483,
+            -5.89645
+          ]
+        },
+        "properties": {
+          "projectId": 16655,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.05541,
+            -17.764037
+          ]
+        },
+        "properties": {
+          "projectId": 16567,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.892468,
+            -8.423657
+          ]
+        },
+        "properties": {
+          "projectId": 16133,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            36.882612,
+            31.805516
+          ]
+        },
+        "properties": {
+          "projectId": 15942,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.315747,
+            27.650599
+          ]
+        },
+        "properties": {
+          "projectId": 15842,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            85.855342,
+            27.036062
+          ]
+        },
+        "properties": {
+          "projectId": 15840,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            82.035578,
+            29.24134
+          ]
+        },
+        "properties": {
+          "projectId": 15770,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -54.170742,
+            -32.354564
+          ]
+        },
+        "properties": {
+          "projectId": 15711,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.023998,
+            32.527918
+          ]
+        },
+        "properties": {
+          "projectId": 15565,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.760251,
+            32.766214
+          ]
+        },
+        "properties": {
+          "projectId": 15550,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            22.54541,
+            32.682864
+          ]
+        },
+        "properties": {
+          "projectId": 15505,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            22.600397,
+            32.741566
+          ]
+        },
+        "properties": {
+          "projectId": 15503,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            108.153456,
+            15.331693
+          ]
+        },
+        "properties": {
+          "projectId": 15398,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.723452,
+            35.952198
+          ]
+        },
+        "properties": {
+          "projectId": 15362,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            94.763438,
+            27.574114
+          ]
+        },
+        "properties": {
+          "projectId": 15310,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            108.176881,
+            15.341445
+          ]
+        },
+        "properties": {
+          "projectId": 15272,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            76.338952,
+            30.052611
+          ]
+        },
+        "properties": {
+          "projectId": 15231,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            94.819994,
+            27.007254
+          ]
+        },
+        "properties": {
+          "projectId": 15230,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            71.410237,
+            29.89983
+          ]
+        },
+        "properties": {
+          "projectId": 15183,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            71.410237,
+            29.89983
+          ]
+        },
+        "properties": {
+          "projectId": 15182,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            93.834583,
+            26.476186
+          ]
+        },
+        "properties": {
+          "projectId": 15128,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            94.140843,
+            27.174731
+          ]
+        },
+        "properties": {
+          "projectId": 15127,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            108.268788,
+            15.380754
+          ]
+        },
+        "properties": {
+          "projectId": 15026,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -3.401838,
+            16.263384
+          ]
+        },
+        "properties": {
+          "projectId": 14997,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -11.604337,
+            14.545424
+          ]
+        },
+        "properties": {
+          "projectId": 14928,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            34.769321,
+            3.756861
+          ]
+        },
+        "properties": {
+          "projectId": 14863,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            125.565775,
+            -8.564378
+          ]
+        },
+        "properties": {
+          "projectId": 14813,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -64.631994,
+            -3.360881
+          ]
+        },
+        "properties": {
+          "projectId": 14792,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.70499,
+            4.809081
+          ]
+        },
+        "properties": {
+          "projectId": 14771,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.468365,
+            3.771736
+          ]
+        },
+        "properties": {
+          "projectId": 14770,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.653072,
+            3.717105
+          ]
+        },
+        "properties": {
+          "projectId": 14769,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.614628,
+            3.953763
+          ]
+        },
+        "properties": {
+          "projectId": 14768,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.850194,
+            5.103767
+          ]
+        },
+        "properties": {
+          "projectId": 14766,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.49753,
+            32.300801
+          ]
+        },
+        "properties": {
+          "projectId": 9038,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.668845,
+            32.417003
+          ]
+        },
+        "properties": {
+          "projectId": 9023,
+          "priority": "MEDIUM"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            95.392109,
+            21.22092
+          ]
+        },
+        "properties": {
+          "projectId": 30300,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.861717,
+            32.927439
+          ]
+        },
+        "properties": {
+          "projectId": 25581,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            95.760911,
+            20.833723
+          ]
+        },
+        "properties": {
+          "projectId": 23274,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.106672,
+            5.706632
+          ]
+        },
+        "properties": {
+          "projectId": 21060,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            32.930054,
+            -2.527737
+          ]
+        },
+        "properties": {
+          "projectId": 19971,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            2.345777,
+            6.37094
+          ]
+        },
+        "properties": {
+          "projectId": 18610,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            89.318392,
+            25.772569
+          ]
+        },
+        "properties": {
+          "projectId": 18545,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            142.199316,
+            -37.412641
+          ]
+        },
+        "properties": {
+          "projectId": 18280,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            142.815736,
+            -37.611701
+          ]
+        },
+        "properties": {
+          "projectId": 18278,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -42.819264,
+            -22.920068
+          ]
+        },
+        "properties": {
+          "projectId": 17914,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -42.830312,
+            -22.912367
+          ]
+        },
+        "properties": {
+          "projectId": 17913,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -43.128014,
+            -22.896934
+          ]
+        },
+        "properties": {
+          "projectId": 17766,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            120.908894,
+            14.826837
+          ]
+        },
+        "properties": {
+          "projectId": 17474,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            120.879383,
+            14.844147
+          ]
+        },
+        "properties": {
+          "projectId": 17470,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -52.017132,
+            -29.602076
+          ]
+        },
+        "properties": {
+          "projectId": 16706,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            122.132588,
+            14.039038
+          ]
+        },
+        "properties": {
+          "projectId": 16701,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -42.914407,
+            -22.943297
+          ]
+        },
+        "properties": {
+          "projectId": 16659,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -43.07755,
+            -22.829399
+          ]
+        },
+        "properties": {
+          "projectId": 16657,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.568991,
+            -1.875357
+          ]
+        },
+        "properties": {
+          "projectId": 16572,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.562394,
+            23.961116
+          ]
+        },
+        "properties": {
+          "projectId": 16505,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            136.942635,
+            36.86529
+          ]
+        },
+        "properties": {
+          "projectId": 16139,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            106.774944,
+            47.947078
+          ]
+        },
+        "properties": {
+          "projectId": 16047,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            104.051397,
+            49.028894
+          ]
+        },
+        "properties": {
+          "projectId": 16038,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            106.471533,
+            48.839382
+          ]
+        },
+        "properties": {
+          "projectId": 15490,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            106.762814,
+            48.64155
+          ]
+        },
+        "properties": {
+          "projectId": 15489,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            92.754734,
+            26.36276
+          ]
+        },
+        "properties": {
+          "projectId": 15129,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            42.046974,
+            4.181409
+          ]
+        },
+        "properties": {
+          "projectId": 14907,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            42.08018,
+            4.153945
+          ]
+        },
+        "properties": {
+          "projectId": 14906,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.496573,
+            33.29862
+          ]
+        },
+        "properties": {
+          "projectId": 9041,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.471672,
+            33.127105
+          ]
+        },
+        "properties": {
+          "projectId": 9040,
+          "priority": "LOW"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            130.446311,
+            33.044692
+          ]
+        },
+        "properties": {
+          "projectId": 9039,
+          "priority": "LOW"
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "projectId": 34854,
+      "locale": "en",
+      "name": "Caribbean Response Hurricane Melissa 2025 Cuba (1)",
+      "shortDescription": "[Hurricane Melissa](https://en.wikipedia.org/wiki/Hurricane_Melissa) Hurricane Melissa made landfall in Cuba on October 29, 2025, causing severe damage across several eastern provinces. The storm led to the evacuation of more than 735,000 people and resulted in widespread destruction of homes, public infrastructure, and power networks. Many communities remain isolated due to flooding and road damage. This project seeks to map building damage in the affected areas using high-resolution imagery to support response and recovery efforts.\n\n",
+      "difficulty": "MODERATE",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub for Latin America and the Caribbean",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1683038085087_hotomhlatamspanishlogocolour2023-918x552.jpg",
+      "campaigns": [
+        {
+          "id": 1011,
+          "name": "2025 Caribbean Response Hurricane Melissa"
+        }
+      ],
+      "percentMapped": 73,
+      "percentValidated": 7,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T17:36:49.619010Z",
+      "dueDate": null,
+      "totalContributors": 67,
+      "country": [
+        "Cuba"
+      ],
+      "creationDate": null,
+      "author": "Juan Carlos Melo Luna",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34394,
+      "locale": "en",
+      "name": "Remote Building Mapping for Davao Earthquakes 2025 - Easy [1]",
+      "shortDescription": "**Map the Way to Recovery: Help Communities in Davao Oriental, Philippines.**\n\nOn October 10, 2025, a powerful double earthquake struck off the coast of Manay, Davao Oriental, causing [severe damage](https://reliefweb.int/report/philippines/philippines-davao-earthquakes-2025-dref-operation-mdrph058) across the Davao Region and Caraga. First responders need accurate maps to deliver aid, and you can help from wherever you are.\n\nThanks to thousands of digital volunteers on MapSwipe who quickly scanned satellite imagery, we've identified the most likely areas of damage in the municipalities of Manay, Caraga, and Tarragona. Now, we need your help to map them in detail.\n\nBy tracing buildings and roads from satellite images, you directly help aid groups reach families with food, shelter, and medical care. ",
+      "difficulty": "EASY",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub Asia-Pacific",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1761530895169_hot-omh-asia-pacific-logo-no-background.png",
+      "campaigns": [
+        {
+          "id": 1045,
+          "name": "Davao Earthquake Mapping 2025"
+        }
+      ],
+      "percentMapped": 99,
+      "percentValidated": 31,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T18:33:44.613452Z",
+      "dueDate": null,
+      "totalContributors": 421,
+      "country": [
+        "Philippines"
+      ],
+      "creationDate": null,
+      "author": "adiatmad",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34096,
+      "locale": "en",
+      "name": "Caribbean Response Hurricane Melissa 2025 Jamaica (2)",
+      "shortDescription": "[Hurricane Melissa](https://en.wikipedia.org/wiki/Hurricane_Melissa) made landfall in Jamaica and other Caribbean islands in late October 2025. In Jamaica it made landfall as a category 5 hurricane on October 28 and has caused extensive damage. So far, 19 deaths and 96 injuries have been reported with approximately 30,000 persons displaced. This project seeks to map building damage using high resolution imagery.",
+      "difficulty": "MODERATE",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub for Latin America and the Caribbean",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1683038085087_hotomhlatamspanishlogocolour2023-918x552.jpg",
+      "campaigns": [
+        {
+          "id": 1011,
+          "name": "2025 Caribbean Response Hurricane Melissa"
+        }
+      ],
+      "percentMapped": 91,
+      "percentValidated": 33,
+      "status": "PUBLISHED",
+      "activeMappers": 1,
+      "lastUpdated": "2025-11-15T15:25:44.033981Z",
+      "dueDate": null,
+      "totalContributors": 65,
+      "country": [
+        "Jamaica"
+      ],
+      "creationDate": null,
+      "author": "Arnelle Isaac",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34062,
+      "locale": "en",
+      "name": "Caribbean Response Hurricane Melissa 2025  Jamaica (1)",
+      "shortDescription": "[Hurricane Melissa](https://en.wikipedia.org/wiki/Hurricane_Melissa) made landfall in Jamaica and other Caribbean islands in late October 2025. In Jamaica it made landfall as a category 5 hurricane on October 28 and has caused extensive damage. So far, 19 deaths and 96 injuries have been reported with approximately 30,000 persons displaced. This project seeks to map building damage using high resolution imagery.",
+      "difficulty": "MODERATE",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub for Latin America and the Caribbean",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1683038085087_hotomhlatamspanishlogocolour2023-918x552.jpg",
+      "campaigns": [
+        {
+          "id": 1011,
+          "name": "2025 Caribbean Response Hurricane Melissa"
+        }
+      ],
+      "percentMapped": 41,
+      "percentValidated": 13,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T18:09:44.002871Z",
+      "dueDate": null,
+      "totalContributors": 69,
+      "country": [
+        "Jamaica"
+      ],
+      "creationDate": null,
+      "author": "Arnelle Isaac",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 33864,
+      "locale": "en",
+      "name": "Mayotte Cyclone Chido - buildings damage assessment - Barakani Coconi Kahani",
+      "shortDescription": "Please contribute to this project to support the response and recovery efforts in Mayotte. **It intends to map the damage to buildings based on post-disaster imagery provided by CNES / Airbus, as well as the roof material**, following [this methodology](https://wiki.openstreetmap.org/wiki/Building_damage_assessment). To map these features, specific JOSM preset and style templates are used, which can be installed from the software's settings. An explanatory video is available in the instructions, once you've clicked on the “Contribute” button.",
+      "difficulty": "CHALLENGING",
+      "priority": "URGENT",
+      "organisationName": "OSM France",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1734818307304_d36d979d3d28f3664ecf91ec25c93bbf591c3952.jpeg",
+      "campaigns": [
+        {
+          "id": 441,
+          "name": "Cyclone Chido"
+        }
+      ],
+      "percentMapped": 89,
+      "percentValidated": 2,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T15:53:47.591621Z",
+      "dueDate": null,
+      "totalContributors": 14,
+      "country": [
+        "France"
+      ],
+      "creationDate": null,
+      "author": "SeverinGeo",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 32710,
+      "locale": "en",
+      "name": "Pakistan Monsoon Floods 2025 - MAP building footprints for Mingora City Part 2",
+      "shortDescription": "Severe flooding has impacted parts of Mingora, Pakistan, disrupting infrastructure and communities. This project aims to improve OpenStreetMap coverage of building footprints in the affected areas to support disaster response, planning, and resilience-building efforts. Your contributions will help local responders and planners better understand the extent of the disaster and effectively directing aid to those in need. Let’s map buildings to support recovery.",
+      "difficulty": "CHALLENGING",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub Asia-Pacific",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1761530895169_hot-omh-asia-pacific-logo-no-background.png",
+      "campaigns": [
+        {
+          "id": 780,
+          "name": "Pakistan Floods 2025"
+        }
+      ],
+      "percentMapped": 95,
+      "percentValidated": 39,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T19:31:17.060650Z",
+      "dueDate": null,
+      "totalContributors": 241,
+      "country": [
+        "Pakistan"
+      ],
+      "creationDate": null,
+      "author": "Honey Fombuena",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 28320,
+      "locale": "en",
+      "name": "Pakistan Monsoon Floods 2025 - VALIDATE building footprints for Mingora City",
+      "shortDescription": "Severe flooding has impacted parts of Mingora, Pakistan, disrupting infrastructure and communities. This project aims to improve OpenStreetMap coverage of building footprints in the affected areas to support disaster response, planning, and resilience-building efforts. Your contributions will help local responders and planners better understand the extent of the disaster and effectively directing aid to those in need. Let’s validate mapped buildings to support recovery.",
+      "difficulty": "MODERATE",
+      "priority": "URGENT",
+      "organisationName": "Open Mapping Hub Asia-Pacific",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1761530895169_hot-omh-asia-pacific-logo-no-background.png",
+      "campaigns": [
+        {
+          "id": 780,
+          "name": "Pakistan Floods 2025"
+        }
+      ],
+      "percentMapped": 62,
+      "percentValidated": 55,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T17:04:16.327783Z",
+      "dueDate": null,
+      "totalContributors": 200,
+      "country": [
+        "Pakistan"
+      ],
+      "creationDate": null,
+      "author": "Honey Fombuena",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34788,
+      "locale": "es",
+      "name": "Mapeo Gestión del Riesgo Barrio Esfuerzos de Paz",
+      "shortDescription": "Mapeo de edificios, caminos, espacios públicos y lugares comunitarios para la gestión del riesgo en el barrio Esfuerzos de Paz de la Comuna 8 de Medellín.",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Centro de Estudios  Pomote de Unaula",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1726732456285_logopomotecentroestudiospoblacionesmovilizacionesterritorios.png",
+      "campaigns": [],
+      "percentMapped": 100,
+      "percentValidated": 30,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-13T23:00:56.658689Z",
+      "dueDate": "2025-11-30T05:00:00Z",
+      "totalContributors": 10,
+      "country": [
+        "Colombia"
+      ],
+      "creationDate": null,
+      "author": "Leonardo Jiménez garcia",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34392,
+      "locale": "en",
+      "name": "Remote Building Mapping for Davao Earthquakes 2025 - Medium [1]",
+      "shortDescription": "**Map the Way to Recovery: Help Communities in Davao Oriental, Philippines.**\n\nOn October 10, 2025, a powerful double earthquake struck off the coast of Manay, Davao Oriental, causing [severe damage](https://reliefweb.int/report/philippines/philippines-davao-earthquakes-2025-dref-operation-mdrph058) across the Davao Region and Caraga. First responders need accurate maps to deliver aid, and you can help from wherever you are.\n\nThanks to thousands of digital volunteers on MapSwipe who quickly scanned satellite imagery, we've identified the most likely areas of damage in the municipalities of Manay, Caraga, and Tarragona. Now, we need your help to map them in detail.\n\nBy tracing buildings and roads from satellite images, you directly help aid groups reach families with food, shelter, and medical care. ",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Open Mapping Hub Asia-Pacific",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1761530895169_hot-omh-asia-pacific-logo-no-background.png",
+      "campaigns": [
+        {
+          "id": 1045,
+          "name": "Davao Earthquake Mapping 2025"
+        }
+      ],
+      "percentMapped": 19,
+      "percentValidated": 2,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T13:59:08.096527Z",
+      "dueDate": null,
+      "totalContributors": 19,
+      "country": [
+        "Philippines"
+      ],
+      "creationDate": null,
+      "author": "adiatmad",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34326,
+      "locale": "en",
+      "name": "Remote Building Mapping for Davao Earthquakes 2025 - HARD",
+      "shortDescription": "**Map the Way to Recovery: Help Communities in Davao Oriental, Philippines.**\n\nOn October 10, 2025, a powerful double earthquake struck off the coast of Manay, Davao Oriental, causing [severe damage](https://reliefweb.int/report/philippines/philippines-davao-earthquakes-2025-dref-operation-mdrph058) across the Davao Region and Caraga. First responders need accurate maps to deliver aid, and you can help from wherever you are.\n\nThanks to thousands of digital volunteers on MapSwipe who quickly scanned satellite imagery, we've identified the most likely areas of damage in the municipalities of Manay, Caraga, and Tarragona. Now, we need your help to map them in detail.\n\nBy tracing buildings and roads from satellite images, you directly help aid groups reach families with food, shelter, and medical care. ",
+      "difficulty": "CHALLENGING",
+      "priority": "HIGH",
+      "organisationName": "Open Mapping Hub Asia-Pacific",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1761530895169_hot-omh-asia-pacific-logo-no-background.png",
+      "campaigns": [
+        {
+          "id": 1045,
+          "name": "Davao Earthquake Mapping 2025"
+        }
+      ],
+      "percentMapped": 4,
+      "percentValidated": 0,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-14T14:38:14.102704Z",
+      "dueDate": null,
+      "totalContributors": 7,
+      "country": [
+        "Philippines"
+      ],
+      "creationDate": null,
+      "author": "adiatmad",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34301,
+      "locale": "en",
+      "name": "Autumn Mapping Sprint 2025–Enhancing OpenStreetMap Data Under RAIN Project: Yashodhara Rural Municipality",
+      "shortDescription": "Enhancing OpenStreetMap Data for Yashodhara Rural Municipality is an initiative by Youth Innovation Lab (YI-LAB) under the RAIN (Resilience, Adaptation and Inclusion in Nepal) Programme, funded by UK in Nepal and implemented by People in Need (PIN) and DanChurchAid (DCA).\n\nThis virtual mapping initiative aims to enhance OpenStreetMap (OSM) data coverage for selected municipalities in Madhesh and Lumbini Provinces to support climate resilience, disaster preparedness, and local adaptation planning.\n\nThe mapping will focus primarily on Land Use/Land Cover (LULC), buildings, roads, water features, and POIs using ESRI World Imagery (Recommended) which are critical elements for local governments to plan and implement evidence-based resilience and disaster management actions.",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Youth Innovation Lab",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1591955610641_Image from iOS.jpg",
+      "campaigns": [],
+      "percentMapped": 10,
+      "percentValidated": 0,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T18:27:07.998716Z",
+      "dueDate": "2025-12-05T18:15:00Z",
+      "totalContributors": 23,
+      "country": [
+        "Nepal"
+      ],
+      "creationDate": null,
+      "author": "Pradip khatiwada",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34300,
+      "locale": "en",
+      "name": "Autumn Mapping Sprint 2025–Enhancing OpenStreetMap Data Under RAIN Project: Shivaraj Municipality",
+      "shortDescription": "Enhancing OpenStreetMap Data for Shivaraj Municipality is an initiative by Youth Innovation Lab (YI-LAB) under the RAIN (Resilience, Adaptation and Inclusion in Nepal) Programme, funded by UK in Nepal and implemented by People in Need (PIN) and DanChurchAid (DCA).\n\nThis virtual mapping initiative aims to enhance OpenStreetMap (OSM) data coverage for selected municipalities in Madhesh and Lumbini Provinces to support climate resilience, disaster preparedness, and local adaptation planning.\n\nThe mapping will focus primarily on Land Use/Land Cover (LULC), buildings, roads, water features, and POIs using ESRI World Imagery (Recommended) which are critical elements for local governments to plan and implement evidence-based resilience and disaster management actions.",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Youth Innovation Lab",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1591955610641_Image from iOS.jpg",
+      "campaigns": [],
+      "percentMapped": 26,
+      "percentValidated": 0,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-15T16:57:15.336146Z",
+      "dueDate": "2025-12-05T18:15:00Z",
+      "totalContributors": 11,
+      "country": [
+        "Nepal"
+      ],
+      "creationDate": null,
+      "author": "Pradip khatiwada",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34299,
+      "locale": "en",
+      "name": "Autumn Mapping Sprint 2025–Enhancing OpenStreetMap Data Under RAIN Project: Sabaila Municipality",
+      "shortDescription": "Enhancing OpenStreetMap Data for Sabaila Municipality is an initiative by Youth Innovation Lab (YI-LAB) under the RAIN (Resilience, Adaptation and Inclusion in Nepal) Programme, funded by UK in Nepal and implemented by People in Need (PIN) and DanChurchAid (DCA).\n\nThis virtual mapping initiative aims to enhance OpenStreetMap (OSM) data coverage for selected municipalities in Madhesh and Lumbini Provinces to support climate resilience, disaster preparedness, and local adaptation planning.\n\nThe mapping will focus primarily on Land Use/Land Cover (LULC), buildings, roads, water features, and POIs using ESRI World Imagery (Recommended) which are critical elements for local governments to plan and implement evidence-based resilience and disaster management actions.",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Youth Innovation Lab",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1591955610641_Image from iOS.jpg",
+      "campaigns": [],
+      "percentMapped": 3,
+      "percentValidated": 0,
+      "status": "PUBLISHED",
+      "activeMappers": 0,
+      "lastUpdated": "2025-11-14T18:31:59.812881Z",
+      "dueDate": "2025-12-05T18:15:00Z",
+      "totalContributors": 11,
+      "country": [
+        "Nepal"
+      ],
+      "creationDate": null,
+      "author": "Pradip khatiwada",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    },
+    {
+      "projectId": 34298,
+      "locale": "en",
+      "name": "Autumn Mapping Sprint 2025–Enhancing OpenStreetMap Data Under RAIN Project: Rapti Sonari Rural Municipality",
+      "shortDescription": "Enhancing OpenStreetMap Data for Rapti Sonari Rural Municipality is an initiative by Youth Innovation Lab (YI-LAB) under the RAIN (Resilience, Adaptation and Inclusion in Nepal) Programme, funded by UK in Nepal and implemented by People in Need (PIN) and DanChurchAid (DCA).\n\nThis virtual mapping initiative aims to enhance OpenStreetMap (OSM) data coverage for selected municipalities in Madhesh and Lumbini Provinces to support climate resilience, disaster preparedness, and local adaptation planning.\n\nThe mapping will focus primarily on Land Use/Land Cover (LULC), buildings, roads, water features, and POIs using ESRI World Imagery (Recommended) which are critical elements for local governments to plan and implement evidence-based resilience and disaster management actions.",
+      "difficulty": "MODERATE",
+      "priority": "HIGH",
+      "organisationName": "Youth Innovation Lab",
+      "organisationLogo": "https://cdn.hotosm.org/tasking-manager/uploads/1591955610641_Image from iOS.jpg",
+      "campaigns": [],
+      "percentMapped": 42,
+      "percentValidated": 0,
+      "status": "PUBLISHED",
+      "activeMappers": 1,
+      "lastUpdated": "2025-11-15T17:48:07.418744Z",
+      "dueDate": "2025-12-05T18:15:00Z",
+      "totalContributors": 11,
+      "country": [
+        "Nepal"
+      ],
+      "creationDate": null,
+      "author": "Pradip khatiwada",
+      "partnerNames": null,
+      "totalAreaSquareKilometers": null
+    }
+  ],
+  "pagination": {
+    "hasNext": true,
+    "hasPrev": false,
+    "nextNum": 2,
+    "page": 1,
+    "pages": 15,
+    "prevNum": null,
+    "perPage": 14,
+    "total": 206
+  }
+}

@@ -1,0 +1,1856 @@
+{
+  "campaigns": [
+    {
+      "id": 261,
+      "name": "2018 India Floods"
+    },
+    {
+      "id": 327,
+      "name": "2019 Bolivia Wildfires"
+    },
+    {
+      "id": 225,
+      "name": "2019IndiaFloods"
+    },
+    {
+      "id": 323,
+      "name": "2019 Typhon Kamurri Response & Preparedness Mapping"
+    },
+    {
+      "id": 320,
+      "name": "2020 Beirut Port Explosion"
+    },
+    {
+      "id": 338,
+      "name": "2021 Nigeria Noma"
+    },
+    {
+      "id": 343,
+      "name": "2022 Chad Mandoul"
+    },
+    {
+      "id": 346,
+      "name": "2022 DRC"
+    },
+    {
+      "id": 344,
+      "name": "2022 Moz Nampula"
+    },
+    {
+      "id": 361,
+      "name": "2022 Nigeria"
+    },
+    {
+      "id": 350,
+      "name": "2022 SSD Lankien"
+    },
+    {
+      "id": 366,
+      "name": "2022 Uganda Ebola Response"
+    },
+    {
+      "id": 516,
+      "name": "2023 Brazil Floods"
+    },
+    {
+      "id": 395,
+      "name": "2023 El Nino Mapping"
+    },
+    {
+      "id": 376,
+      "name": "2023 Huila Angola"
+    },
+    {
+      "id": 409,
+      "name": "2023 Hurricane Otis Mexico"
+    },
+    {
+      "id": 408,
+      "name": "2023 Kenya Homa Bay"
+    },
+    {
+      "id": 375,
+      "name": "2023 Magaria Niger IRS"
+    },
+    {
+      "id": 390,
+      "name": "2023 Typhoon Mawar"
+    },
+    {
+      "id": 426,
+      "name": "2024 Belize Wildfire"
+    },
+    {
+      "id": 437,
+      "name": "2024 Colombia Mapaton Nacional UNGRD"
+    },
+    {
+      "id": 432,
+      "name": "2024 Hurricane Beryl "
+    },
+    {
+      "id": 434,
+      "name": "2024 Mapatón Preventivo de Gestión del Riesgo - Ecuador"
+    },
+    {
+      "id": 423,
+      "name": "2024 Rio Grande do Sul Floods"
+    },
+    {
+      "id": 446,
+      "name": "2025 Argentina Floods"
+    },
+    {
+      "id": 1011,
+      "name": "2025 Caribbean Response Hurricane Melissa"
+    },
+    {
+      "id": 483,
+      "name": "2025 Colombia Mapatón Nacional "
+    },
+    {
+      "id": 979,
+      "name": "2025 Mexico Floods Response"
+    },
+    {
+      "id": 714,
+      "name": "2025 México Mapatón Nacional"
+    },
+    {
+      "id": 846,
+      "name": "2025 Perú Mapatón Nacional"
+    },
+    {
+      "id": 187,
+      "name": "#4CDLiberia"
+    },
+    {
+      "id": 186,
+      "name": "4 County Digitization Liberia"
+    },
+    {
+      "id": 34,
+      "name": "Accelerated Water and Sanitation for All (ASWA II)"
+    },
+    {
+      "id": 216,
+      "name": "Actions Mines Boké"
+    },
+    {
+      "id": 316,
+      "name": "Aegean Sea Earthquake Support"
+    },
+    {
+      "id": 67,
+      "name": "AF_CityMap"
+    },
+    {
+      "id": 354,
+      "name": "Afghanistan Earthquake 2022"
+    },
+    {
+      "id": 813,
+      "name": "Afghanistan Earthquake 2025"
+    },
+    {
+      "id": 405,
+      "name": "Afghanistan Earthquake Response October 2023"
+    },
+    {
+      "id": 427,
+      "name": "Afghanistan Floods 2024"
+    },
+    {
+      "id": 145,
+      "name": "Afghanistan Roads Inventory"
+    },
+    {
+      "id": 251,
+      "name": "AketiHealthZone"
+    },
+    {
+      "id": 551,
+      "name": "Akosombo Dam Spillage, Ghana"
+    },
+    {
+      "id": 44,
+      "name": "AlbaniaEarthquake"
+    },
+    {
+      "id": 300,
+      "name": "#Allpeopleonmap"
+    },
+    {
+      "id": 425,
+      "name": "AP Hub - Climate Change Campaign 2024"
+    },
+    {
+      "id": 182,
+      "name": "AyudaVenezuela"
+    },
+    {
+      "id": 372,
+      "name": "Bali Flash Flood 2022"
+    },
+    {
+      "id": 377,
+      "name": "Bamyan Province Afghanistan"
+    },
+    {
+      "id": 205,
+      "name": "Bangla Delta Project"
+    },
+    {
+      "id": 353,
+      "name": "Bangladesh Flood Response 2022"
+    },
+    {
+      "id": 74,
+      "name": "Banke Nepal"
+    },
+    {
+      "id": 26,
+      "name": "Bardiya Nepal"
+    },
+    {
+      "id": 78,
+      "name": "Barsalogho"
+    },
+    {
+      "id": 156,
+      "name": "BaruunUrtMapathon2020"
+    },
+    {
+      "id": 112,
+      "name": "#BaseRoadsVsOpenData"
+    },
+    {
+      "id": 310,
+      "name": " Basse-Kotto"
+    },
+    {
+      "id": 436,
+      "name": "BassiknouDistrict"
+    },
+    {
+      "id": 254,
+      "name": "Beboto"
+    },
+    {
+      "id": 266,
+      "name": "Beitbridge mapping"
+    },
+    {
+      "id": 23,
+      "name": "Bio Hotspots"
+    },
+    {
+      "id": 345,
+      "name": "Bogoso Explosion 2022"
+    },
+    {
+      "id": 355,
+      "name": "Booster Grant Nepal"
+    },
+    {
+      "id": 127,
+      "name": "BornoCrisis"
+    },
+    {
+      "id": 433,
+      "name": "Building Climate Resilient Communities in the Pacific Islands"
+    },
+    {
+      "id": 258,
+      "name": "Burkina Faso"
+    },
+    {
+      "id": 335,
+      "name": "Canchaque Landslides 2021"
+    },
+    {
+      "id": 113,
+      "name": "Capacity Building"
+    },
+    {
+      "id": 392,
+      "name": "CAPMAP"
+    },
+    {
+      "id": 284,
+      "name": "#car"
+    },
+    {
+      "id": 70,
+      "name": "CarapitaCaracas"
+    },
+    {
+      "id": 120,
+      "name": "#car_mortality_survey"
+    },
+    {
+      "id": 945,
+      "name": "Cebu Earthquake 2025"
+    },
+    {
+      "id": 319,
+      "name": "Central America Hurricanes: Eta & Iota"
+    },
+    {
+      "id": 157,
+      "name": "CentreNordSahelRegionBF"
+    },
+    {
+      "id": 228,
+      "name": "#citymapathon_singapore"
+    },
+    {
+      "id": 52,
+      "name": "CleanStreets"
+    },
+    {
+      "id": 118,
+      "name": "COEGHANA"
+    },
+    {
+      "id": 340,
+      "name": "COLLABDev"
+    },
+    {
+      "id": 371,
+      "name": "Colombia Landslides October 2022"
+    },
+    {
+      "id": 39,
+      "name": "CommonSensing"
+    },
+    {
+      "id": 20,
+      "name": "Common Sensing"
+    },
+    {
+      "id": 410,
+      "name": "Consolidated Test"
+    },
+    {
+      "id": 237,
+      "name": "COVID-19"
+    },
+    {
+      "id": 332,
+      "name": "COVID Vaccination"
+    },
+    {
+      "id": 32,
+      "name": "CP3 Project"
+    },
+    {
+      "id": 135,
+      "name": "Crowdsourcing Non-Camp Refugee Data"
+    },
+    {
+      "id": 321,
+      "name": "Cyclone Amphan Support"
+    },
+    {
+      "id": 441,
+      "name": "Cyclone Chido"
+    },
+    {
+      "id": 8,
+      "name": "#CycloneGita"
+    },
+    {
+      "id": 30,
+      "name": "Cyclone Idai"
+    },
+    {
+      "id": 448,
+      "name": "Cyclone Jude-25"
+    },
+    {
+      "id": 184,
+      "name": "Cyclone Kenneth"
+    },
+    {
+      "id": 204,
+      "name": "Cyclone Lekima"
+    },
+    {
+      "id": 163,
+      "name": "Cyclone Ockhi"
+    },
+    {
+      "id": 347,
+      "name": "Cyclones Ana Batsirai and Emnati 2022"
+    },
+    {
+      "id": 217,
+      "name": "Dang Nepal"
+    },
+    {
+      "id": 180,
+      "name": "DarkhanMapathon2020"
+    },
+    {
+      "id": 9,
+      "name": "#dataevidencedecisionmaking"
+    },
+    {
+      "id": 158,
+      "name": "#datafordecisionmaking"
+    },
+    {
+      "id": 242,
+      "name": "#dataforevidencedecision"
+    },
+    {
+      "id": 235,
+      "name": "#dataforevidencedecisionmaking"
+    },
+    {
+      "id": 1045,
+      "name": "Davao Earthquake Mapping 2025"
+    },
+    {
+      "id": 246,
+      "name": "Decentralization"
+    },
+    {
+      "id": 33,
+      "name": "DeltaAmacuro"
+    },
+    {
+      "id": 265,
+      "name": "DengueFeverHonduras"
+    },
+    {
+      "id": 326,
+      "name": "Denizli Earthquakes"
+    },
+    {
+      "id": 373,
+      "name": "Digital Nepal"
+    },
+    {
+      "id": 83,
+      "name": "Digital Volunteers"
+    },
+    {
+      "id": 94,
+      "name": "Disaster Preparedness"
+    },
+    {
+      "id": 115,
+      "name": "Disaster Preparedness in the South Pacific"
+    },
+    {
+      "id": 230,
+      "name": "Disaster Response"
+    },
+    {
+      "id": 105,
+      "name": "Disaster Response & Preparedness"
+    },
+    {
+      "id": 7,
+      "name": "Disaster Risk mapping in Dushanbe"
+    },
+    {
+      "id": 322,
+      "name": "Djibouti Flooding 2019"
+    },
+    {
+      "id": 89,
+      "name": "Douentza"
+    },
+    {
+      "id": 553,
+      "name": "DRC Congo River Floods"
+    },
+    {
+      "id": 879,
+      "name": "DRC Ebola 2025"
+    },
+    {
+      "id": 313,
+      "name": "DRC Maxar-Ecopia Buildings"
+    },
+    {
+      "id": 98,
+      "name": "DRONEBIRD"
+    },
+    {
+      "id": 126,
+      "name": "#DroneDelivery"
+    },
+    {
+      "id": 194,
+      "name": "#DroneWings"
+    },
+    {
+      "id": 357,
+      "name": "Durban Floods: South Africa"
+    },
+    {
+      "id": 362,
+      "name": "Eastern Region Uganda Floods"
+    },
+    {
+      "id": 356,
+      "name": "East Timor Flood 2022"
+    },
+    {
+      "id": 168,
+      "name": "Ebola2018"
+    },
+    {
+      "id": 306,
+      "name": "Ebola 2018"
+    },
+    {
+      "id": 80,
+      "name": "Ebola2018resilience"
+    },
+    {
+      "id": 108,
+      "name": "#Ebola2019"
+    },
+    {
+      "id": 138,
+      "name": "Ebola2019resilience"
+    },
+    {
+      "id": 385,
+      "name": "Ecuador Earthquake March 2023"
+    },
+    {
+      "id": 393,
+      "name": "ECUADOR: FLOODS - JUNE 2023"
+    },
+    {
+      "id": 328,
+      "name": "Ecuador-Peru Earthquake"
+    },
+    {
+      "id": 311,
+      "name": "Educate Girls India"
+    },
+    {
+      "id": 374,
+      "name": "Election Nepal 2022"
+    },
+    {
+      "id": 209,
+      "name": "#eliminate cholera"
+    },
+    {
+      "id": 298,
+      "name": "#eliminate malaria"
+    },
+    {
+      "id": 279,
+      "name": "EmbuCounty"
+    },
+    {
+      "id": 233,
+      "name": "endcov"
+    },
+    {
+      "id": 294,
+      "name": "#Erbil"
+    },
+    {
+      "id": 381,
+      "name": "Ethiopia Drought and Famine 2023"
+    },
+    {
+      "id": 442,
+      "name": "Ethiopia Landslides 2024"
+    },
+    {
+      "id": 146,
+      "name": "EUROSHA"
+    },
+    {
+      "id": 248,
+      "name": "E&Y"
+    },
+    {
+      "id": 422,
+      "name": "Fangak County"
+    },
+    {
+      "id": 101,
+      "name": "Female Genital Mutilation"
+    },
+    {
+      "id": 256,
+      "name": "Filling the data gaps"
+    },
+    {
+      "id": 130,
+      "name": "FiwilaMissionHealthCentre"
+    },
+    {
+      "id": 416,
+      "name": "Flash Floods Malawi 2024"
+    },
+    {
+      "id": 236,
+      "name": "Flooding resilience"
+    },
+    {
+      "id": 234,
+      "name": "Flood resilience"
+    },
+    {
+      "id": 241,
+      "name": "ForecastBasedFinancing"
+    },
+    {
+      "id": 293,
+      "name": "#FOSS4G_SotM_Oceania"
+    },
+    {
+      "id": 36,
+      "name": "Gaalkacyo - Somalia"
+    },
+    {
+      "id": 413,
+      "name": "Gaza Update"
+    },
+    {
+      "id": 141,
+      "name": "GISCorps"
+    },
+    {
+      "id": 12,
+      "name": "#GISDay"
+    },
+    {
+      "id": 200,
+      "name": "#GISDayMULS"
+    },
+    {
+      "id": 208,
+      "name": "GomaUpdate"
+    },
+    {
+      "id": 206,
+      "name": "Gorkha Mapping PER project"
+    },
+    {
+      "id": 123,
+      "name": "GPSDD"
+    },
+    {
+      "id": 214,
+      "name": "#grabph2020comm"
+    },
+    {
+      "id": 440,
+      "name": "H2H Mapping for Sudan 2024"
+    },
+    {
+      "id": 309,
+      "name": "Haiti20190914"
+    },
+    {
+      "id": 337,
+      "name": "Haiti Earthquake 2021"
+    },
+    {
+      "id": 19,
+      "name": "#haut-mbomou"
+    },
+    {
+      "id": 183,
+      "name": "#HDSS"
+    },
+    {
+      "id": 76,
+      "name": "#healthymothershealthybabies"
+    },
+    {
+      "id": 149,
+      "name": "#hidrolândia"
+    },
+    {
+      "id": 201,
+      "name": "Hidroltuango"
+    },
+    {
+      "id": 116,
+      "name": "HOT Youth Mappers"
+    },
+    {
+      "id": 325,
+      "name": "Hurricane Dorian"
+    },
+    {
+      "id": 365,
+      "name": "Hurricane Fiona 2022"
+    },
+    {
+      "id": 367,
+      "name": "Hurricane Julia"
+    },
+    {
+      "id": 339,
+      "name": "IIEP UNESCO"
+    },
+    {
+      "id": 222,
+      "name": "INACT"
+    },
+    {
+      "id": 270,
+      "name": "Inaware"
+    },
+    {
+      "id": 648,
+      "name": "Indonesia 2025"
+    },
+    {
+      "id": 231,
+      "name": "Informal Settlements"
+    },
+    {
+      "id": 286,
+      "name": "Iran-Iraq Earthquake"
+    },
+    {
+      "id": 244,
+      "name": "Iran-Iraq Earthquake 2017"
+    },
+    {
+      "id": 2,
+      "name": "#irs"
+    },
+    {
+      "id": 148,
+      "name": "IRScampaignNizi"
+    },
+    {
+      "id": 174,
+      "name": "IRScampaignRuyigi"
+    },
+    {
+      "id": 329,
+      "name": "IRScampaignRyansoro"
+    },
+    {
+      "id": 283,
+      "name": "Ituri"
+    },
+    {
+      "id": 46,
+      "name": "#IWD2020"
+    },
+    {
+      "id": 59,
+      "name": "Jamaica Disaster Mapping"
+    },
+    {
+      "id": 415,
+      "name": "Jiwaka Province, PNG"
+    },
+    {
+      "id": 192,
+      "name": "Kaart"
+    },
+    {
+      "id": 167,
+      "name": "#Kaart"
+    },
+    {
+      "id": 82,
+      "name": "kaartph"
+    },
+    {
+      "id": 122,
+      "name": "kaartph2018"
+    },
+    {
+      "id": 95,
+      "name": "kaart-ph-ncr"
+    },
+    {
+      "id": 169,
+      "name": "Kailali District"
+    },
+    {
+      "id": 549,
+      "name": "Kenya Flood Relief 2023/24"
+    },
+    {
+      "id": 1077,
+      "name": "Kenya Marakwet Landslides"
+    },
+    {
+      "id": 164,
+      "name": "Kenya PB Project"
+    },
+    {
+      "id": 51,
+      "name": "Khulna District Mapping"
+    },
+    {
+      "id": 277,
+      "name": "KilaueaEruption2018"
+    },
+    {
+      "id": 424,
+      "name": "Know Your City"
+    },
+    {
+      "id": 87,
+      "name": "KouroussaPrefecture"
+    },
+    {
+      "id": 747,
+      "name": "Kyushu Floods 2025"
+    },
+    {
+      "id": 119,
+      "name": "#Lassa #mapping"
+    },
+    {
+      "id": 269,
+      "name": "#LassaMapping"
+    },
+    {
+      "id": 273,
+      "name": "Lassa Mapping"
+    },
+    {
+      "id": 324,
+      "name": "Lebanon (Chouf) Wildfires"
+    },
+    {
+      "id": 438,
+      "name": "Lebanon Conflict 2024"
+    },
+    {
+      "id": 404,
+      "name": "Libya Floods 2023"
+    },
+    {
+      "id": 315,
+      "name": "Local Impact Governance Activity"
+    },
+    {
+      "id": 301,
+      "name": "LSHTM"
+    },
+    {
+      "id": 173,
+      "name": "MachineLearning"
+    },
+    {
+      "id": 10,
+      "name": "#Malaria"
+    },
+    {
+      "id": 161,
+      "name": "Malaria Elimination"
+    },
+    {
+      "id": 378,
+      "name": "Malawi Cholera Outbreak"
+    },
+    {
+      "id": 188,
+      "name": "Mambasa"
+    },
+    {
+      "id": 140,
+      "name": "mandiavato"
+    },
+    {
+      "id": 62,
+      "name": "Maniema"
+    },
+    {
+      "id": 84,
+      "name": "Map2020"
+    },
+    {
+      "id": 25,
+      "name": "map_2020_FUTA_NAV"
+    },
+    {
+      "id": 86,
+      "name": "#map2endFGM"
+    },
+    {
+      "id": 41,
+      "name": "#Map4Bj"
+    },
+    {
+      "id": 253,
+      "name": "#Map4ML"
+    },
+    {
+      "id": 54,
+      "name": "Map4Tg"
+    },
+    {
+      "id": 178,
+      "name": "Mapathon_Battle for Vulnerable Disaster Communities in Nigeria"
+    },
+    {
+      "id": 289,
+      "name": "#mapathonKenyaRedCross"
+    },
+    {
+      "id": 45,
+      "name": "MapaTime!"
+    },
+    {
+      "id": 170,
+      "name": "MapEasternDRCongo"
+    },
+    {
+      "id": 414,
+      "name": "Mapeos Amazónicos"
+    },
+    {
+      "id": 159,
+      "name": "MapKenya"
+    },
+    {
+      "id": 189,
+      "name": "Map KwaZulu Natal"
+    },
+    {
+      "id": 223,
+      "name": "#mapmakoko"
+    },
+    {
+      "id": 16,
+      "name": "#mapperiurban"
+    },
+    {
+      "id": 278,
+      "name": "MapPH"
+    },
+    {
+      "id": 49,
+      "name": "Mapping Community Schools"
+    },
+    {
+      "id": 224,
+      "name": "Mapping elements at risk"
+    },
+    {
+      "id": 162,
+      "name": "Mapping Erbil Governorate"
+    },
+    {
+      "id": 6,
+      "name": "Mapping Flood Disaster Communities in Nigeria 2018"
+    },
+    {
+      "id": 229,
+      "name": "Mapping for First Responders"
+    },
+    {
+      "id": 406,
+      "name": "Mapping in Karnali Province, Nepal"
+    },
+    {
+      "id": 303,
+      "name": "Mapping Liberia"
+    },
+    {
+      "id": 29,
+      "name": "Mapping Peri-urban Areas"
+    },
+    {
+      "id": 53,
+      "name": "Mapping Peri-Urban Areas"
+    },
+    {
+      "id": 106,
+      "name": "Mapping Resilience"
+    },
+    {
+      "id": 226,
+      "name": "Mapping Vulnerable flood communities in Rivers State Nigeria"
+    },
+    {
+      "id": 69,
+      "name": "Mapping Yemen"
+    },
+    {
+      "id": 50,
+      "name": "Mapping Zanzibar"
+    },
+    {
+      "id": 296,
+      "name": "MapSomalia"
+    },
+    {
+      "id": 121,
+      "name": "MapSouthKivu"
+    },
+    {
+      "id": 68,
+      "name": "maptime_melbourne"
+    },
+    {
+      "id": 220,
+      "name": "MapUganda"
+    },
+    {
+      "id": 75,
+      "name": "MapWithAI"
+    },
+    {
+      "id": 37,
+      "name": "#Map with RapID"
+    },
+    {
+      "id": 386,
+      "name": "Marburg Virus Disease Equatorial Guinea 2023"
+    },
+    {
+      "id": 383,
+      "name": "Masisi2023"
+    },
+    {
+      "id": 176,
+      "name": "Mbeya urban planning"
+    },
+    {
+      "id": 4,
+      "name": "Mbomou"
+    },
+    {
+      "id": 336,
+      "name": "Mediterranean Wildfires 2021"
+    },
+    {
+      "id": 72,
+      "name": "#METEOR"
+    },
+    {
+      "id": 165,
+      "name": "#MigrationCrisisDarien"
+    },
+    {
+      "id": 172,
+      "name": "Mini grids ×"
+    },
+    {
+      "id": 100,
+      "name": "Mini Grids 2021"
+    },
+    {
+      "id": 81,
+      "name": "#missingmaps"
+    },
+    {
+      "id": 190,
+      "name": "#MissingMaps"
+    },
+    {
+      "id": 288,
+      "name": "Missing Maps"
+    },
+    {
+      "id": 88,
+      "name": "Missing Millions"
+    },
+    {
+      "id": 369,
+      "name": "MizoramState"
+    },
+    {
+      "id": 40,
+      "name": "MkushiRHC"
+    },
+    {
+      "id": 401,
+      "name": "Moissala2023"
+    },
+    {
+      "id": 151,
+      "name": "MoissalaChad"
+    },
+    {
+      "id": 264,
+      "name": "#MonroviaMarkets"
+    },
+    {
+      "id": 402,
+      "name": "Morocco Earthquake 2023"
+    },
+    {
+      "id": 252,
+      "name": "MountUlawun"
+    },
+    {
+      "id": 681,
+      "name": "Mozambique: Cabo Delgado Displacement 2025"
+    },
+    {
+      "id": 117,
+      "name": "Mozambique Floods Mapping"
+    },
+    {
+      "id": 5,
+      "name": "Mozambique Unrest"
+    },
+    {
+      "id": 133,
+      "name": "MSF Buildings Mapping"
+    },
+    {
+      "id": 185,
+      "name": "#MurunMapathon2019"
+    },
+    {
+      "id": 73,
+      "name": "MurunMapathon2020"
+    },
+    {
+      "id": 449,
+      "name": "Myanmar Earthquake 2025"
+    },
+    {
+      "id": 27,
+      "name": "NakamiroMapping"
+    },
+    {
+      "id": 60,
+      "name": "#nana-gribizi"
+    },
+    {
+      "id": 363,
+      "name": "N'Beika City Floods Mauritania"
+    },
+    {
+      "id": 394,
+      "name": "N'Djamena 2023"
+    },
+    {
+      "id": 281,
+      "name": "Ndjili"
+    },
+    {
+      "id": 65,
+      "name": "NecocliColombia"
+    },
+    {
+      "id": 299,
+      "name": "NecoclíColombia"
+    },
+    {
+      "id": 166,
+      "name": "#nenomapping"
+    },
+    {
+      "id": 550,
+      "name": "Nepal Earthquake Response 2023"
+    },
+    {
+      "id": 312,
+      "name": "#NewCitiesUG"
+    },
+    {
+      "id": 153,
+      "name": "Nexus"
+    },
+    {
+      "id": 99,
+      "name": "NigerFloods2018"
+    },
+    {
+      "id": 370,
+      "name": "Nigeria Floods 2022"
+    },
+    {
+      "id": 435,
+      "name": "Nigeria Floods 2024"
+    },
+    {
+      "id": 125,
+      "name": "Niger Republic Mapping"
+    },
+    {
+      "id": 55,
+      "name": "NigerState"
+    },
+    {
+      "id": 114,
+      "name": "NMPBotswana"
+    },
+    {
+      "id": 912,
+      "name": "NorthCIV"
+    },
+    {
+      "id": 444,
+      "name": "Northern India Floods 2023"
+    },
+    {
+      "id": 292,
+      "name": "NorthKivu"
+    },
+    {
+      "id": 384,
+      "name": "North Kivu IDP camps 2023"
+    },
+    {
+      "id": 314,
+      "name": "Northwest & Southwest Crisis - Cameroon"
+    },
+    {
+      "id": 285,
+      "name": "NP&HC"
+    },
+    {
+      "id": 243,
+      "name": "ntds"
+    },
+    {
+      "id": 15,
+      "name": "NuevaCapital"
+    },
+    {
+      "id": 14,
+      "name": "Nyangatom Health"
+    },
+    {
+      "id": 333,
+      "name": "Nyiragongo 2021"
+    },
+    {
+      "id": 419,
+      "name": "OMH-ESA Climate Campaign 2024"
+    },
+    {
+      "id": 450,
+      "name": "OMH-ESA Climate Campaign 2025"
+    },
+    {
+      "id": 308,
+      "name": "Ondo Buildings Mapping"
+    },
+    {
+      "id": 77,
+      "name": "#On The Map"
+    },
+    {
+      "id": 227,
+      "name": "Open Cities Africa"
+    },
+    {
+      "id": 64,
+      "name": "Open Cities Can Tho"
+    },
+    {
+      "id": 388,
+      "name": "Open Cities Caribbean"
+    },
+    {
+      "id": 71,
+      "name": "OpenCitiesKinshasa"
+    },
+    {
+      "id": 334,
+      "name": "OpenCities LAC"
+    },
+    {
+      "id": 287,
+      "name": "Open Cities Monrovia"
+    },
+    {
+      "id": 24,
+      "name": "Open Data For SDG2 Food Security"
+    },
+    {
+      "id": 90,
+      "name": "Open Data For SDG2 Food Security in Nigeria"
+    },
+    {
+      "id": 412,
+      "name": "OpenMapping4Resilience in Bangladesh"
+    },
+    {
+      "id": 257,
+      "name": "Open Schools"
+    },
+    {
+      "id": 280,
+      "name": "#osakaquake2018"
+    },
+    {
+      "id": 348,
+      "name": "OSM Brazil Activation for Floods Q1 2022"
+    },
+    {
+      "id": 199,
+      "name": "OSM Burundi"
+    },
+    {
+      "id": 96,
+      "name": "OSMGeoWeek"
+    },
+    {
+      "id": 211,
+      "name": "OSM Kedougou"
+    },
+    {
+      "id": 212,
+      "name": "#OSMKenya"
+    },
+    {
+      "id": 143,
+      "name": "OSM Madagascar"
+    },
+    {
+      "id": 104,
+      "name": "OSM-TR Mappy Weekend"
+    },
+    {
+      "id": 615,
+      "name": "Ouaddai Province Chad"
+    },
+    {
+      "id": 154,
+      "name": "#ouaka"
+    },
+    {
+      "id": 147,
+      "name": "Ouaka"
+    },
+    {
+      "id": 260,
+      "name": "#ouham"
+    },
+    {
+      "id": 291,
+      "name": "Ouham"
+    },
+    {
+      "id": 250,
+      "name": "oui"
+    },
+    {
+      "id": 780,
+      "name": "Pakistan Floods 2025"
+    },
+    {
+      "id": 364,
+      "name": "Pakistan: Floods, Monsoon Season 2022"
+    },
+    {
+      "id": 380,
+      "name": "Panamerican Highway Landslide 2023"
+    },
+    {
+      "id": 431,
+      "name": "Papua New Guinea Landslides 2024"
+    },
+    {
+      "id": 268,
+      "name": "Peru Earthquake"
+    },
+    {
+      "id": 179,
+      "name": "PerúFriaje2018"
+    },
+    {
+      "id": 240,
+      "name": "PetareCaracas"
+    },
+    {
+      "id": 341,
+      "name": "PH3D"
+    },
+    {
+      "id": 110,
+      "name": "#phase2"
+    },
+    {
+      "id": 232,
+      "name": "#Phase2"
+    },
+    {
+      "id": 142,
+      "name": "Phase4"
+    },
+    {
+      "id": 198,
+      "name": "PH disaster response"
+    },
+    {
+      "id": 210,
+      "name": "PH emergency response"
+    },
+    {
+      "id": 124,
+      "name": "PhilAWARE"
+    },
+    {
+      "id": 428,
+      "name": "Philippines Kanlaon Volcano Eruption 2024"
+    },
+    {
+      "id": 318,
+      "name": "Philippine Typhoons: Rolly & Ulysses"
+    },
+    {
+      "id": 61,
+      "name": "PH map data improvement"
+    },
+    {
+      "id": 155,
+      "name": "PH road network improvement"
+    },
+    {
+      "id": 144,
+      "name": "#pilotmapping"
+    },
+    {
+      "id": 259,
+      "name": "PIVOT Madagascar"
+    },
+    {
+      "id": 418,
+      "name": "PNG Earthquake March 2024"
+    },
+    {
+      "id": 137,
+      "name": "PNG Volcanic Risk Reduction"
+    },
+    {
+      "id": 35,
+      "name": "PokotLandslides"
+    },
+    {
+      "id": 407,
+      "name": "Projet WC-DR-SIDS Îles du Saloum"
+    },
+    {
+      "id": 131,
+      "name": "pupsjcwts"
+    },
+    {
+      "id": 150,
+      "name": "#puttingeveryoneonthemap"
+    },
+    {
+      "id": 271,
+      "name": "#ramanihuria"
+    },
+    {
+      "id": 31,
+      "name": "#ram-rwanda"
+    },
+    {
+      "id": 42,
+      "name": "ResilienceAcademy"
+    },
+    {
+      "id": 276,
+      "name": "Road Network Improvement x Kaart"
+    },
+    {
+      "id": 219,
+      "name": "Roads Inventory Project"
+    },
+    {
+      "id": 247,
+      "name": "Rohingyia crisis"
+    },
+    {
+      "id": 274,
+      "name": "Rohingyia Crisis"
+    },
+    {
+      "id": 218,
+      "name": "Routine Immunization Response"
+    },
+    {
+      "id": 249,
+      "name": "#RRRDC"
+    },
+    {
+      "id": 391,
+      "name": "Rwanda: Floods and Landslides - May 2023"
+    },
+    {
+      "id": 79,
+      "name": "SainshandMapathon2020"
+    },
+    {
+      "id": 129,
+      "name": "SainShandMapathon2020"
+    },
+    {
+      "id": 43,
+      "name": "Sala"
+    },
+    {
+      "id": 160,
+      "name": "SalamatChad"
+    },
+    {
+      "id": 552,
+      "name": "Sea of Japan Earthquake 2024"
+    },
+    {
+      "id": 207,
+      "name": "Secondary Cities (2C) Project"
+    },
+    {
+      "id": 3,
+      "name": "Services Advisor"
+    },
+    {
+      "id": 48,
+      "name": "Sevilla"
+    },
+    {
+      "id": 128,
+      "name": "Show Buildings and roads on map"
+    },
+    {
+      "id": 443,
+      "name": "Sikkim Floods"
+    },
+    {
+      "id": 202,
+      "name": "SilaRegionChad"
+    },
+    {
+      "id": 196,
+      "name": "SKMap4EmergencyServices"
+    },
+    {
+      "id": 109,
+      "name": "Slum Mapping"
+    },
+    {
+      "id": 58,
+      "name": "SmartCities"
+    },
+    {
+      "id": 103,
+      "name": "SMC"
+    },
+    {
+      "id": 213,
+      "name": "SMGL"
+    },
+    {
+      "id": 134,
+      "name": "Soavinandriana"
+    },
+    {
+      "id": 420,
+      "name": "Sokoto24"
+    },
+    {
+      "id": 18,
+      "name": "Solar_AF"
+    },
+    {
+      "id": 56,
+      "name": "SomaliaFloodsMay2018"
+    },
+    {
+      "id": 445,
+      "name": "Somalia IDP Camps 2024/25"
+    },
+    {
+      "id": 47,
+      "name": "sombetini"
+    },
+    {
+      "id": 330,
+      "name": "South of Madagascar Drought"
+    },
+    {
+      "id": 111,
+      "name": "South Sudan Floods 2019"
+    },
+    {
+      "id": 351,
+      "name": "South Sudan Floods 2022"
+    },
+    {
+      "id": 439,
+      "name": "Spain Floods 2024"
+    },
+    {
+      "id": 21,
+      "name": "SSSIMapathon"
+    },
+    {
+      "id": 132,
+      "name": "State of the Map Africa 2019"
+    },
+    {
+      "id": 400,
+      "name": "Sudan Crisis 2023"
+    },
+    {
+      "id": 368,
+      "name": "Sudan: White and Blue Nile Regions Flash Floods"
+    },
+    {
+      "id": 238,
+      "name": "SukhbaatarMapathon2020"
+    },
+    {
+      "id": 255,
+      "name": "#sustainablefoodoutlets"
+    },
+    {
+      "id": 305,
+      "name": "#Syria"
+    },
+    {
+      "id": 421,
+      "name": "Taiwan Earthquake 2024"
+    },
+    {
+      "id": 239,
+      "name": "Tambayan Center"
+    },
+    {
+      "id": 411,
+      "name": "Tandjile"
+    },
+    {
+      "id": 177,
+      "name": "Tanzania Mini-Grids"
+    },
+    {
+      "id": 102,
+      "name": "Tanzania Village"
+    },
+    {
+      "id": 396,
+      "name": "Test Campaign"
+    },
+    {
+      "id": 399,
+      "name": "The India Flood 2023"
+    },
+    {
+      "id": 92,
+      "name": "TNZmissingvillages"
+    },
+    {
+      "id": 57,
+      "name": "#Trash mapping"
+    },
+    {
+      "id": 290,
+      "name": "TrashMapping"
+    },
+    {
+      "id": 417,
+      "name": "Tropical Cyclone Filipo2024"
+    },
+    {
+      "id": 382,
+      "name": "Tropical Cyclone Freddy 2023"
+    },
+    {
+      "id": 317,
+      "name": "Tropical Cyclone Molave"
+    },
+    {
+      "id": 342,
+      "name": "Tropical Cyclone Odette 2021"
+    },
+    {
+      "id": 352,
+      "name": "Tropical Storm Agaton 2022"
+    },
+    {
+      "id": 295,
+      "name": "TsetserlegMapathon2020"
+    },
+    {
+      "id": 387,
+      "name": "Turkey and Syria Earthquake Recovery 2023"
+    },
+    {
+      "id": 379,
+      "name": "Turkey and Syria Earthquake Response February 2023"
+    },
+    {
+      "id": 447,
+      "name": "Twic County"
+    },
+    {
+      "id": 197,
+      "name": "Typhoid Burden Assessment"
+    },
+    {
+      "id": 66,
+      "name": "uchaguzi"
+    },
+    {
+      "id": 11,
+      "name": "Uganda Open Mapping"
+    },
+    {
+      "id": 262,
+      "name": "UlaangomMapathon2020"
+    },
+    {
+      "id": 307,
+      "name": "UliastaiMapathon2020"
+    },
+    {
+      "id": 63,
+      "name": "UndurkhaanMapathon2020"
+    },
+    {
+      "id": 13,
+      "name": "UN Maps for Central African Republic"
+    },
+    {
+      "id": 297,
+      "name": "UN Maps for DR Congo"
+    },
+    {
+      "id": 267,
+      "name": "UN maps for Somalia"
+    },
+    {
+      "id": 22,
+      "name": "UN Maps for Somalia"
+    },
+    {
+      "id": 195,
+      "name": "VenSit"
+    },
+    {
+      "id": 107,
+      "name": "#VenSit"
+    },
+    {
+      "id": 331,
+      "name": "wash4chi_town"
+    },
+    {
+      "id": 17,
+      "name": "WASH Mozambique"
+    },
+    {
+      "id": 181,
+      "name": "waste-control"
+    },
+    {
+      "id": 275,
+      "name": "Water For All"
+    },
+    {
+      "id": 1,
+      "name": "#WaterproofignData"
+    },
+    {
+      "id": 282,
+      "name": "#WaterproofingData"
+    },
+    {
+      "id": 582,
+      "name": "West Bank Update 2025"
+    },
+    {
+      "id": 302,
+      "name": "WesternNepal"
+    },
+    {
+      "id": 215,
+      "name": "WomenConnect"
+    },
+    {
+      "id": 152,
+      "name": "Women Connect Challenge"
+    },
+    {
+      "id": 203,
+      "name": "World Water Day"
+    },
+    {
+      "id": 171,
+      "name": "#YearofReturn"
+    },
+    {
+      "id": 272,
+      "name": "Yemaapi Ghana"
+    },
+    {
+      "id": 38,
+      "name": "Yemen Analysis Hub"
+    },
+    {
+      "id": 136,
+      "name": "YouthMapper Research"
+    },
+    {
+      "id": 28,
+      "name": "YouthMappers"
+    },
+    {
+      "id": 93,
+      "name": "#YouthMappers"
+    },
+    {
+      "id": 221,
+      "name": "YouthMappers Research Fellowship"
+    },
+    {
+      "id": 349,
+      "name": "Zambia Census"
+    },
+    {
+      "id": 191,
+      "name": "Zambia Cholera Outbreak 2018"
+    },
+    {
+      "id": 91,
+      "name": "Zambia cholera response"
+    },
+    {
+      "id": 263,
+      "name": "Zambia Mini-Grids"
+    },
+    {
+      "id": 193,
+      "name": "Zanzibar Mapping Initiative"
+    },
+    {
+      "id": 85,
+      "name": "#ZERO WASTE"
+    },
+    {
+      "id": 139,
+      "name": "ZMI Open Data"
+    },
+    {
+      "id": 97,
+      "name": "ZuunModMapathon2019"
+    },
+    {
+      "id": 304,
+      "name": "ZuunModMapathon2020"
+    },
+    {
+      "id": 175,
+      "name": "Нікополь – давнє місто"
+    }
+  ]
+}
